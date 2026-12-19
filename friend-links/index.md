@@ -8,12 +8,12 @@ groups:
     list:
       - name: 科技酱
         link: https://docs.asoe.cn
-        avatar: https://gitee.com/hbxdss/temporary-warehouse/raw/master/%E7%9D%A1%E7%A5%9E%E5%8D%9A%E5%AE%A2/TechSauce-Logo.webp
+        avatar: https://raw.giteeusercontent.com/hbxdss/temporary-warehouse/raw/master/%E7%9D%A1%E7%A5%9E%E5%8D%9A%E5%AE%A2/%E9%A1%B5%E9%9D%A2%E5%9B%BE%E7%89%87/TechSauce-Logo.webp
         desc: 此博客由科技酱帮助搭建
         organization: 科技酱
       - name: 踏浪的小说站
         link: https://talangs.cn
-        avatar: https://raw.giteeusercontent.com/hbxdss/temporary-warehouse/raw/master/%E7%9D%A1%E7%A5%9E%E5%8D%9A%E5%AE%A2/talang.webp
+        avatar: https://raw.giteeusercontent.com/hbxdss/temporary-warehouse/raw/master/%E7%9D%A1%E7%A5%9E%E5%8D%9A%E5%AE%A2/%E9%A1%B5%E9%9D%A2%E5%9B%BE%E7%89%87/talang.webp
         desc: 一个可以发布和阅读小说的小天地~
         organization: 踏浪
 createTime: 2026/10/23 23:52:31

@@ -4,7 +4,7 @@ title: 首页
 config:
   - type: hero
     full: true
-    backgroundImage: https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1920&q=80
+    backgroundImage: https://raw.giteeusercontent.com/hbxdss/temporary-warehouse/raw/master/%E7%9D%A1%E7%A5%9E%E5%8D%9A%E5%AE%A2/%E9%A1%B5%E9%9D%A2%E5%9B%BE%E7%89%87/hero-bg.jpg
     hero:
       name: 喊不醒的睡神
       tagline: 苟日睡，日日睡，又日睡
